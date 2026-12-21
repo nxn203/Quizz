@@ -1,0 +1,15 @@
+{
+  "name": "quiz-club-backend",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "quiz-club": "file:..",
+    "sql.js": "^1.13.0"
+  }
+}
